@@ -1,4 +1,4 @@
-# yanjiahuan
+# NingQian
 Finance-to-AI builder focused on credit research agents, RAG evaluation, and applied LLM workflows.
 
 ## Current Focus
@@ -25,4 +25,3 @@ Coming soon:
 ## Contact
 
 - GitHub: @jiahuanyan123-source
-- Email:609822883@qq.com
